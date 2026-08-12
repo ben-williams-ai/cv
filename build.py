@@ -180,6 +180,19 @@ def render(meta, sections):
     with open(CSS, encoding="utf-8") as f:
         css = f.read()
 
+    body = "\n".join(p)
+
+    # A <thead> is repeated on every page by paged-media renderers and, unlike
+    # a position:fixed element, it reserves real vertical space so it cannot
+    # collide with content. This is a 1-column wrapper only -- entries inside
+    # remain CSS grid, so per-entry break-inside:avoid still applies.
+    if meta.get("updated"):
+        body = (
+            '<table class="page-frame"><thead><tr><td>'
+            '<div class="running-header">Last updated {}</div>'
+            "</td></tr></thead><tbody><tr><td>\n{}\n</td></tr></tbody></table>"
+        ).format(inline(meta["updated"]), body)
+
     title = "{} — CV".format(meta.get("name", "CV"))
     return (
         "<!doctype html>\n<html lang=\"en\"><head>"
@@ -187,7 +200,7 @@ def render(meta, sections):
         "<title>{}</title>"
         "<style>\n{}\n</style>"
         "</head><body>\n{}\n</body></html>\n"
-    ).format(html.escape(title), css, "\n".join(p))
+    ).format(html.escape(title), css, body)
 
 
 # ------------------------------------------------------------------------ pdf

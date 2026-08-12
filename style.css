@@ -28,7 +28,39 @@
 
 @page {
   size: A4;
-  margin: 18mm 16mm 18mm 16mm;
+  margin: 16mm 16mm 18mm 16mm;
+}
+
+/* ---------- running header, repeated on every page ----------
+
+   build.py wraps the document in a single-column table whose <thead> holds
+   the "Last updated" line. Paged media repeats a thead on every sheet AND
+   reserves vertical space for it, so it cannot overlap content.
+
+   Do NOT reimplement this with position:fixed. Chrome only paints a fixed
+   element inside the page content box, so it lands on top of the first
+   content line; lifting it with a negative `top` or a negative translateY
+   relocates it to the page BOTTOM and drops it from the final page. Both
+   were measured.                                                          */
+
+.page-frame {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.page-frame > thead > tr > td,
+.page-frame > tbody > tr > td {
+  padding: 0;
+  border: 0;
+  vertical-align: top;
+}
+
+.running-header {
+  text-align: right;
+  font-size: 8pt;
+  color: var(--ink-soft);
+  letter-spacing: 0.1pt;
+  padding-bottom: 5mm;
 }
 
 * { box-sizing: border-box; }
