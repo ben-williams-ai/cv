@@ -96,8 +96,13 @@ section:first-of-type h2 { margin-top: 2mm; }
 .entry .when {
   color: var(--ink-soft);
   font-variant-numeric: tabular-nums;
-  white-space: nowrap;
 }
+
+/* build.py adds .nowrap to date-like labels only, so "10/2025 – 07/2026"
+   never breaks. Prose labels (e.g. "Selected articles on lead author works")
+   are free to wrap inside the fixed-width column instead of spilling into
+   the gutter. */
+.entry .when.nowrap { white-space: nowrap; }
 
 /* Bulleted sub-items. The bullet sits on the content-column edge and the
    text indents from it, so these rows still line up with every other

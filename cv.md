@@ -24,7 +24,7 @@ updated: August 2026
 07/2017 – 07/2018 :: **University of Queensland** — Undergraduate study abroad programme.
 09/2015 – 06/2019 :: **University of Exeter** — BSc (Hons) Biological Sciences. 1st Class with Dean's Commendation.
 
-## Publications
+## Publications (lead author works)
 
 > Please see my [Google Scholar profile](https://scholar.google.com/citations?hl=en&user=pFv_9LsAAAAJ&view_op=list_works&sortby=pubdate) for a more up-to-date list including co-author publications.
 
@@ -83,9 +83,15 @@ Williams et al. (2021) :: Low-cost action cameras offer potential for widespread
 2019 :: **Graduate Teaching Assistant** — Plant Science, 1st-year BSc module. University of Exeter.
 2019 :: **Graduate Teaching Assistant** — Fundamental Principles of Biosciences, 1st-year BSc module. University of Exeter.
 
+## Voluntary Experience
+
+04/2022 – 04/2025 :: **Reef Conservation UK** — Annual Symposium Committee Member. London, UK.
+05/2016 – 06/2017 :: **Biological Sciences Society, University of Exeter** — Student Society President.
+05/2015 – 08/2015 :: **Voluntary Service Overseas** — Development volunteer. Lindi, Tanzania.
+
 ## Media Coverage
 
-Selected articles ::
+Selected articles on lead author works ::
   - **Bloomberg** — [What does a dying coral reef sound like?](https://www.bloomberg.com/news/articles/2024-08-20/what-does-a-dying-coral-reef-sound-like-ai-is-developing-an-answer)
   - **Forbes** — [How AI can assist coral reef restoration](https://www.forbes.com/sites/priyashukla/2022/05/31/how-ai-can-assist-in-coral-reef-restoration/?sh=75d56c6c787a)
   - **The Times** — [Reef 'symphonies' provide signal to coral health — with help from AI](https://www.thetimes.com/uk/healthcare/article/reef-symphonies-provide-signal-to-coral-health-with-help-from-ai-bcmd9wr20)
@@ -97,9 +103,3 @@ Radio ::
   - Times Radio, UK; BBC Local Radio (5 Counties), UK; The World, US Public Radio, USA; FM4, Austria.
 Podcasts ::
   - [Wall Street Journal — The Future of Everything](https://www.wsj.com/podcasts/wsj-the-future-of-everything/why-sound-could-be-key-to-the-future-of-coral-reefs/b0ce944b-22c3-46d2-a72c-6b86304186e0); [NiceGenes!](https://www.youtube.com/watch?v=IyA5HQQpDYQ); [ZSL Wild Science](https://open.spotify.com/episode/3rtKU6LgZXhiajAu2BAlJR?si=5FVKmqydRWeJgYv3jtEajA); Climate Curious.
-
-## Voluntary Experience
-
-04/2022 – 2025 :: **Reef Conservation UK** — Annual Symposium Committee Member. London, UK.
-05/2016 – 06/2017 :: **Biological Sciences Society, University of Exeter** — Student Society President.
-05/2015 – 08/2015 :: **Voluntary Service Overseas** — Development volunteer. Lindi, Tanzania.

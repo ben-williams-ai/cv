@@ -135,6 +135,14 @@ def parse(src):
 
 # ---------------------------------------------------------------------- render
 
+DATELIKE = re.compile(r"^[\d/–—\-\s]*(Present)?$")
+
+
+def is_datelike(label):
+    """True for '2024', '10/2025 – 07/2026', '07/2026 – Present' and similar."""
+    return bool(DATELIKE.match(label))
+
+
 def render(meta, sections):
     p = ['<div class="masthead">']
     p.append("<h1>{}</h1>".format(inline(meta.get("name", ""))))
@@ -154,7 +162,10 @@ def render(meta, sections):
             # a multi-item entry may split across pages; a single one may not
             cls = "entry splittable" if len(b["items"]) > 2 else "entry"
             p.append('<div class="{}">'.format(cls))
-            p.append('<div class="when">{}</div>'.format(inline(b["when"])))
+            # Date-like labels must never break ("10/2025 – 07/2026"); prose
+            # labels are allowed to wrap inside the fixed-width column.
+            when_cls = "when nowrap" if is_datelike(b["when"]) else "when"
+            p.append('<div class="{}">{}</div>'.format(when_cls, inline(b["when"])))
             p.append('<div class="what">')
             if b["what"]:
                 p.append(inline(b["what"]))
@@ -225,13 +236,14 @@ def main():
     print("cv.html  {} sections, {} entries, {} links".format(
         len(sections), n_entries, n_links))
 
-    # The left column is a fixed width in style.css (--date-col) and .when is
-    # nowrap, so an over-long label would silently spill into the gutter.
+    # The left column is a fixed width in style.css (--date-col). Prose labels
+    # wrap, so only the non-wrapping date-like ones can spill into the gutter.
     # ~22 chars is what 38mm holds at 10.5pt Calibri.
     LEFT_MAX = 22
     long_labels = sorted(
         ((b["when"], s["title"]) for s in sections for b in s["blocks"]
-         if b["kind"] == "entry" and len(b["when"]) > LEFT_MAX),
+         if b["kind"] == "entry"
+         and is_datelike(b["when"]) and len(b["when"]) > LEFT_MAX),
         key=lambda t: -len(t[0]),
     )
     if long_labels:
