@@ -1,0 +1,178 @@
+/* ---------------------------------------------------------------
+   CV stylesheet. Tweak the variables; the layout follows.
+   Page-break behaviour is defined in the PAGINATION block at the
+   bottom -- that is what stops entries splitting across pages.
+   --------------------------------------------------------------- */
+
+:root {
+  --ink:        #1a1a1a;   /* body text                     */
+  --ink-soft:   #4a4a4a;   /* date column, secondary text   */
+  --accent:     #0f4761;   /* section headings (from your original) */
+  --rule:       #d8dee2;   /* hairline under headings       */
+
+  --font:       "Calibri", "Carlito", "Helvetica Neue", Arial, sans-serif;
+  --size:       10.5pt;    /* body size -- the main density dial   */
+  --lead:       1.42;      /* line height                          */
+
+  /* The left column is a FIXED width, because each .entry is its own grid
+     and so cannot share a max-content column with its siblings. It must be
+     wide enough for the longest left-hand label in cv.md -- currently
+     "Dumoulin et al. (2025)", which needs ~36.5mm at 10.5pt. build.py warns
+     if you add a longer one. */
+  --date-col:   38mm;
+  --gutter:     5mm;       /* gap between the two columns          */
+
+  --gap-entry:  2.2mm;     /* vertical space between entries       */
+  --gap-section: 7mm;      /* space above a section heading        */
+}
+
+@page {
+  size: A4;
+  margin: 18mm 16mm 18mm 16mm;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: var(--size);
+  line-height: var(--lead);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- masthead (page 1 only) ---------- */
+
+.masthead {
+  margin-bottom: 6mm;
+  padding-bottom: 3mm;
+  border-bottom: 1.6pt solid var(--accent);
+}
+
+.masthead h1 {
+  margin: 0;
+  font-size: 21pt;
+  font-weight: 700;
+  letter-spacing: -0.2pt;
+  color: var(--accent);
+}
+
+.masthead .tagline {
+  margin-top: 1.2mm;
+  font-size: 10pt;
+  color: var(--ink-soft);
+}
+
+.masthead .contact {
+  margin-top: 1.8mm;
+  font-size: 9.5pt;
+  color: var(--ink-soft);
+}
+
+/* ---------- sections ---------- */
+
+h2 {
+  margin: var(--gap-section) 0 2.6mm 0;
+  padding-bottom: 1mm;
+  font-size: 12pt;
+  font-weight: 700;
+  color: var(--accent);
+  border-bottom: 0.6pt solid var(--rule);
+  letter-spacing: 0.1pt;
+}
+
+section:first-of-type h2 { margin-top: 2mm; }
+
+/* ---------- entries: two-column grid, not a table ---------- */
+
+.entry {
+  display: grid;
+  grid-template-columns: var(--date-col) 1fr;
+  column-gap: var(--gutter);
+  margin-bottom: var(--gap-entry);
+}
+
+.entry .when {
+  color: var(--ink-soft);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* Bulleted sub-items. The bullet sits on the content-column edge and the
+   text indents from it, so these rows still line up with every other
+   section rather than drifting right. */
+.entry .what > ul {
+  margin: 0;
+  padding-left: 3mm;
+  list-style: none;
+}
+
+.entry .what > ul > li {
+  position: relative;
+  margin-bottom: 0.9mm;
+}
+
+.entry .what > ul > li::before {
+  content: "·";
+  position: absolute;
+  left: -3mm;
+  color: var(--ink-soft);
+}
+
+/* full-width note line (e.g. the Google Scholar pointer) */
+.note {
+  margin: 0 0 3mm 0;
+  font-size: 9.8pt;
+  color: var(--ink-soft);
+  font-style: italic;
+}
+
+/* ---------- links ---------- */
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 0.5pt solid rgba(15, 71, 97, 0.35);
+}
+
+/* ---------- PAGINATION: the part that fixes the spill ---------- */
+
+/* An entry is atomic -- a date never separates from its content. */
+.entry {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+/* A heading never sits alone at the foot of a page. */
+h2 {
+  break-after: avoid;
+  page-break-after: avoid;
+  break-inside: avoid;
+}
+
+/* Keep a heading with at least its first entry. */
+section { break-before: auto; }
+
+/* No orphaned/widowed lines inside a wrapped entry. */
+p, li, .what { orphans: 2; widows: 2; }
+
+/* Media-coverage style blocks have multi-line lists; allow those to
+   break if they genuinely cannot fit, rather than pushing a whole
+   page of whitespace. */
+.entry.splittable {
+  break-inside: auto;
+  page-break-inside: auto;
+}
+
+/* ---------- screen preview niceties (ignored in print) ---------- */
+
+@media screen {
+  body {
+    max-width: 210mm;
+    margin: 0 auto;
+    padding: 18mm 16mm;
+    background: #fff;
+  }
+  html { background: #eef1f3; }
+}
