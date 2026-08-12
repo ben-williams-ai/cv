@@ -8,7 +8,7 @@ updated: August 2026
 ## Employment
 
 07/2026 – Present :: **Echo Labs** — Applied ML Scientist. London, UK.
-10/2025 – 07/2026 :: **Pillar VC** — Encode: AI for Science Fellow, Imperial College London.
+10/2025 – 07/2026 :: **Pillar VC** — Encode: AI for Science Fellow, Imperial College London, UK.
 09/2023 – 12/2023 :: **Google DeepMind** — PhD Student Researcher. San Francisco, USA.
 01/2023 – 06/2023 :: **Mars** — PhD Marine Science Officer Internship. London, UK & Makassar, Indonesia.
 04/2021 – 06/2021 :: **Mars** — Marine Data Analyst. London, UK.
@@ -30,7 +30,7 @@ updated: August 2026
 
 Williams et al. (2026) :: A protocol for producing 3D Gaussian splats of large seabed habitats. **ECCV**. In review.
 Williams et al. (2026) :: Evidence of ecosystem process recovery across a large-scale coral reef restoration programme using AI accelerated soundscape analysis. **JoAE**. Under revision. [Preprint](https://doi.org/10.1101/2025.09.24.678197).
-Williams et al. (2026) :: Widespread bomb fishing in Indo-Pacific archipelago revealed through machine learning accelerated passive acoustic monitoring. **RemSEC**. Accepted.
+Williams et al. (2026) :: Widespread bomb fishing in Indo-Pacific archipelago revealed through machine learning accelerated passive acoustic monitoring. **RemSEC**. [Article](https://doi.org/10.1002/rse2.70093).
 Williams et al. (2025) :: Using tropical reef, bird and unrelated sounds for superior transfer learning in marine bioacoustics. **Phil. Trans. B**. [Article](https://doi.org/10.1098/rstb.2024.0280).
 Williams et al. (2025) :: Unlocking the soundscape of coral reefs with artificial intelligence. **PLOS Comp. Bio**. [Article](https://doi.org/10.1371/journal.pcbi.1013029).
 Williams et al. (2022) :: Enhancing automated analysis of marine soundscapes using ecoacoustic indices and machine learning. **Eco. Inds**. [Article](https://doi.org/10.1016/j.ecolind.2022.108986).
