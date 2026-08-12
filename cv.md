@@ -102,4 +102,4 @@ TV ::
 Radio ::
   - Times Radio, UK; BBC Local Radio (5 Counties), UK; The World, US Public Radio, USA; FM4, Austria.
 Podcasts ::
-  - [Wall Street Journal — The Future of Everything](https://www.wsj.com/podcasts/wsj-the-future-of-everything/why-sound-could-be-key-to-the-future-of-coral-reefs/b0ce944b-22c3-46d2-a72c-6b86304186e0); [NiceGenes!](https://www.youtube.com/watch?v=IyA5HQQpDYQ); [ZSL Wild Science](https://open.spotify.com/episode/3rtKU6LgZXhiajAu2BAlJR?si=5FVKmqydRWeJgYv3jtEajA); Climate Curious.
+  - [Wall Street Journal — The Future of Everything](https://www.wsj.com/podcasts/wsj-the-future-of-everything/why-sound-could-be-key-to-the-future-of-coral-reefs/b0ce944b-22c3-46d2-a72c-6b86304186e0); [TEDx Climate Curious](https://open.spotify.com/episode/7vRUFBdWPo0jFUPqyuKJcu); [NiceGenes!](https://www.youtube.com/watch?v=IyA5HQQpDYQ); [ZSL Wild Science](https://open.spotify.com/episode/3rtKU6LgZXhiajAu2BAlJR?si=5FVKmqydRWeJgYv3jtEajA).
