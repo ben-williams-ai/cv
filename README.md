@@ -17,8 +17,6 @@ python3 build.py --html   # HTML only, for iterating on style.css
 | `build.py` | `cv.md` → `cv.html` → `cv.pdf`. |
 | `cv.pdf` | Rendered output, committed so it's versioned and linkable. |
 | `cv.html` | Intermediate, gitignored. |
-| `Ben Williams CV Jan 2026.docx` | Original Word version, kept for reference. |
-| `Ben Williams CV Jan 2026 (repaired).docx` | Pagination-repaired Word version. **Stale** — see below. |
 
 ## Source grammar
 
@@ -57,9 +55,3 @@ Here, each entry is a CSS grid row with `break-inside: avoid`, and headings carr
 The left column is a **fixed** width (`--date-col`), because each `.entry` is its own
 grid and so can't share a `max-content` column with its siblings. `build.py` warns if
 you add a left-hand label too long to fit.
-
-## Known issue
-
-The two `.docx` files predate several rounds of content edits and no longer match
-`cv.md`. Either regenerate them from `cv.md` or delete them — don't edit them by hand
-and reintroduce two sources of truth.
