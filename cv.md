@@ -99,8 +99,9 @@ Selected articles on lead author works ::
   - **Reuters** — [Crackling or desolate? AI trained to hear coral's sounds of life](https://www.reuters.com/business/environment/crackling-or-desolate-ai-trained-hear-corals-sounds-life-2022-06-06/)
   - **Euronews** — [AI can track the health of coral reefs through their 'song', but what does it sound like?](https://www.euronews.com/next/2022/05/31/ai-can-track-the-health-of-coral-reefs-through-their-song-but-what-does-it-sound-like)
 TV ::
-  - Expert opinion on *Nano*, 3Sat, Germany.
-  - News feature on NetExplo Award-winning work, France 24, France.
+  - **BBC**, *Blue Planet III*, UK, 2026 — Contributed audio for the series; named in the credits.
+  - **France 24**, France, 2023 — News feature on NetExplo Award-winning work.
+  - **3Sat**, *Nano*, Germany, 2022 — Expert opinion.
 Radio ::
   - Times Radio, UK; BBC Local Radio (5 Counties), UK; The World, US Public Radio, USA; FM4, Austria.
 Podcasts ::
