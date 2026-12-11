@@ -25,6 +25,7 @@ python3 build.py --html   # HTML only, for iterating on style.css
 name: Ben Williams
 tagline: ...
 contact: ...
+summary: one-line statement under the contact line (optional)
 updated: August 2026
 ---
 

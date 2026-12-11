@@ -11,6 +11,7 @@ Source grammar (cv.md)
     name: Ben Williams
     tagline: ...
     contact: ...
+    summary: ...
     updated: August 2026
     ---
 
@@ -150,6 +151,8 @@ def render(meta, sections):
         p.append('<div class="tagline">{}</div>'.format(inline(meta["tagline"])))
     if meta.get("contact"):
         p.append('<div class="contact">{}</div>'.format(inline(meta["contact"])))
+    if meta.get("summary"):
+        p.append('<div class="summary">{}</div>'.format(inline(meta["summary"])))
     p.append("</div>")
 
     for sec in sections:

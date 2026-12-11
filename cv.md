@@ -2,6 +2,7 @@
 name: Ben Williams
 tagline: Machine learning · Ecology · Computer vision · Marine conservation
 contact: ben@echolabs.org · [Google Scholar](https://scholar.google.com/citations?hl=en&user=pFv_9LsAAAAJ&view_op=list_works&sortby=pubdate) · [LinkedIn](https://www.linkedin.com/in/ben-williams-ai) · London, UK
+summary: Building AI for nature full-time since 2019.
 updated: December 2026
 ---
 
