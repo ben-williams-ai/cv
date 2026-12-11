@@ -36,7 +36,7 @@ Williams et al. (2025) :: Unlocking the soundscape of coral reefs with artificia
 Williams et al. (2022) :: Enhancing automated analysis of marine soundscapes using ecoacoustic indices and machine learning. **Eco. Inds**. [Article](https://doi.org/10.1016/j.ecolind.2022.108986).
 Williams et al. (2021) :: Low-cost action cameras offer potential for widespread acoustic monitoring of marine ecosystems. **Eco. Inds**. [Article](https://doi.org/10.1016/j.ecolind.2021.107957).
 
-## Grants
+## Funding Awarded
 
 2025 :: Encode: AI for Science Fellowship, Pillar VC. **£300k**
 2025 :: CORDAP Local Innovation Programme (co-applicant). **$100k**
