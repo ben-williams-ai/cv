@@ -9,6 +9,7 @@ updated: December 2026
 ## Employment
 
 07/2026 – Present :: **Echo Labs** — Applied Machine Learning Scientist. London, UK.
+09/2026 – Present :: **Imperial College London** — Visiting Researcher. London, UK.
 10/2025 – 07/2026 :: **Pillar VC** — Encode: AI for Science Fellow, Imperial College London, UK.
 09/2023 – 12/2023 :: **Google DeepMind** — PhD Student Researcher. San Francisco, USA.
 01/2023 – 06/2023 :: **Mars** — PhD Marine Science Officer Internship. London, UK & Makassar, Indonesia.
