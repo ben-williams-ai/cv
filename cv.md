@@ -2,12 +2,12 @@
 name: Ben Williams
 tagline: Machine learning · Ecology · Computer vision · Marine conservation
 contact: ben@echolabs.org · [Google Scholar](https://scholar.google.com/citations?hl=en&user=pFv_9LsAAAAJ&view_op=list_works&sortby=pubdate) · [LinkedIn](https://www.linkedin.com/in/ben-williams-ai) · London, UK
-updated: July 2026
+updated: December 2026
 ---
 
 ## Employment
 
-07/2026 – Present :: **Echo Labs** — Applied ML Scientist. London, UK.
+07/2026 – Present :: **Echo Labs** — Applied Machine Learning Scientist. London, UK.
 10/2025 – 07/2026 :: **Pillar VC** — Encode: AI for Science Fellow, Imperial College London, UK.
 09/2023 – 12/2023 :: **Google DeepMind** — PhD Student Researcher. San Francisco, USA.
 01/2023 – 06/2023 :: **Mars** — PhD Marine Science Officer Internship. London, UK & Makassar, Indonesia.
@@ -29,7 +29,7 @@ updated: July 2026
 > Please see my [Google Scholar profile](https://scholar.google.com/citations?hl=en&user=pFv_9LsAAAAJ&view_op=list_works&sortby=pubdate) for a more up-to-date list including co-author publications.
 
 Williams et al. (2026) :: A protocol for producing 3D Gaussian splats of large seabed habitats. **ECCV**. In review.
-Williams et al. (2026) :: Evidence of ecosystem process recovery across a large-scale coral reef restoration programme using AI accelerated soundscape analysis. **JoAE**. Under revision. [Preprint](https://doi.org/10.1101/2025.09.24.678197).
+Williams et al. (2026) :: Evidence of ecosystem process recovery across a large-scale coral reef restoration programme using AI accelerated soundscape analysis. **JoAE**. Accepted, in press. [Preprint](https://doi.org/10.1101/2025.09.24.678197).
 Williams et al. (2026) :: Widespread bomb fishing in Indo-Pacific archipelago revealed through machine learning accelerated passive acoustic monitoring. **RemSEC**. [Article](https://doi.org/10.1002/rse2.70093).
 Williams et al. (2025) :: Using tropical reef, bird and unrelated sounds for superior transfer learning in marine bioacoustics. **Phil. Trans. B**. [Article](https://doi.org/10.1098/rstb.2024.0280).
 Williams et al. (2025) :: Unlocking the soundscape of coral reefs with artificial intelligence. **PLOS Comp. Bio**. [Article](https://doi.org/10.1371/journal.pcbi.1013029).
@@ -99,6 +99,7 @@ Selected articles on lead author works ::
   - **Euronews** — [AI can track the health of coral reefs through their 'song', but what does it sound like?](https://www.euronews.com/next/2022/05/31/ai-can-track-the-health-of-coral-reefs-through-their-song-but-what-does-it-sound-like)
 TV ::
   - Expert opinion on *Nano*, 3Sat, Germany.
+  - News feature on NetExplo Award-winning work, France 24, France.
 Radio ::
   - Times Radio, UK; BBC Local Radio (5 Counties), UK; The World, US Public Radio, USA; FM4, Austria.
 Podcasts ::
